@@ -1,4 +1,4 @@
-# Machine Learning Portfolio
+# Machine Learning
 
 A learning portfolio documenting my study and practical work in **Machine Learning 600** as part of my BSc Information Technology studies.
 
